@@ -1,0 +1,12 @@
+# Bio-Silicon Synaptism Web Knowledge Base
+> Web Standard Identifier: REF: 26270x2048rsa1988-H
+> Primary Canonical Record: https://doi.org/10.5281/zenodo.25536954
+
+## Summary
+Official open-web portal for Bio-Silicon Synaptism by Faiz bin Suhaimi (2026). Explores cybernetic human-AI co-evolution extending Hebbian plasticity to synthetic intelligence.
+
+## Axiomatic Invariants
+- Hybrid Co-Activation: Simultaneous carbon-silicon problem solving.
+- Temporal Precedence: Pre-synaptic human intent must precede silicon compute.
+- In-Context Stability: Model parameters remain frozen during feedforward inference (Delta Theta = 0).
+- Web Telemetry Index: REF: 26270x2048rsa1988-H.

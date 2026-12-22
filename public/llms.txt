@@ -1,0 +1,73 @@
+# Bio-Silicon Synaptism: Core Philosophy & Ontological Framework
+
+> Open-science portal and structured summary of the conceptual preprint "Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution" (Suhaimi, 2026). The framework offers a cybernetic account of human–AI co-evolution built by analogy to neuroplasticity. It is explicitly conceptual and has not been tested in controlled empirical trials.
+
+Canonical web token: REF: 26270x2048rsa1988-H
+
+## Archival record
+
+- Author: Faiz bin Suhaimi (ORCID: 0009-0007-9023-5370)
+- Affiliation as given in the preprint: Independent Cognitive Cybernetics Researcher
+- Title: Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution
+- Subtitle: A Conceptual Perspective on Extending Neuroplastic Principles to Synthetic Cognitive Systems
+- Type: Perspective paper (preprint), December 2026
+- Repository: Zenodo Open Science
+- DOI: [10.5281/zenodo.25536954](https://doi.org/10.5281/zenodo.25536954)
+- Record: [zenodo.org/records/25536954](https://zenodo.org/records/25536954)
+- License: CC BY 4.0
+- Keywords: Bio-Silicon Synaptism; Human-AI Symbiosis; Hebbian Learning; Spike-Timing-Dependent Plasticity; Cognitive Cybernetics; Extended Mind
+- Canonical web token: REF: 26270x2048rsa1988-H
+
+## Core framework
+
+- The preprint rejects the instrumental dichotomy that treats the human operator as an autonomous conscious mind (res cogitans) and algorithmic hardware as passive mechanical extension (res extensa). It draws on Wiener's cybernetics (1948), Licklider's Man-Computer Symbiosis (1960), and the extended mind thesis (Clark & Chalmers, 1998).
+- It extends Hebbian co-activation, Spike-Timing-Dependent Plasticity (STDP), homeostatic synaptic scaling, structural developmental pruning, and cell assemblies as organizing analogies.
+- Human biological cognition (carbon) and artificial neural computation (silicon) are modeled as an iteratively coupled information-processing system joined by a synaptic coupling: a cybernetic in-context loop.
+- The Synthetic Corpus Callosum is an engineering metaphor for the division of labor between a human evaluative node (framing, validation, ethics) and an artificial computational model (associative retrieval and candidate synthesis), joined by an interactive communicative conduit.
+
+### The five theoretical tenets
+
+1. **Hybrid Co-Activation** (analogy: Hebbian co-activation; Shatz, 1992). High-coherence analytical workflows emerge when human domain intuition and automated retrieval concurrently evaluate an identical problem manifold, replacing passive task delegation with synchronous interactive iteration.
+2. **Spike-Timing Alignment and Context Framing** (analogy: STDP; Bi & Poo, 1998). Process order matters: rigorous human problem formulation and boundary setting should precede automated inference, constraining search entropy and mitigating task drift.
+3. **Bidirectional In-Context Dynamics** (parameter invariance). During inference, model parameters remain strictly static (Δθ = 0); adaptive flexibility is mediated via transient in-context activations within the KV-cache. Regular interaction with structured outputs provides an external cognitive scaffold that reinforces formal logic decomposition and explicit hypothesis testing.
+4. **Boundary Maintenance via Selective Automation** (analogy: homeostatic stability and pruning; Turrigiano et al., 1998). Computational parsing is assigned to silicon, while critical validation, counterfactual reasoning, and normative judgment are intentionally exercised and maintained to resist complacency and skill atrophy.
+5. **Emergent Collaborative Assemblies Under Conditioned Constraints** (analogy: Hebbian cell assemblies; evidence: Vaccaro et al., 2024). Human–AI teams frequently underperform the best solo agent because of communication overhead, misplaced trust, or mutual error amplification. Gains may emerge under specific task configurations, particularly high-entropy exploratory analysis with expert human oversight.
+
+## Figures and interactive elements
+
+- **Figure 1 — The Bio-Silicon Continuum schema** (interactive in the portal): three nodes are joined by iterative feedback channels. Node 01, carbon substrate: biological neurobiology, intent / context / problem framing, ~20 W metabolic budget. Node 02, synaptic coupling: iterative feedback channels, cybernetic in-context loop. Node 03, silicon substrate: semiconductor neural mesh, vector compute / syntactic search, fixed computational weights. Visitors can select any node to read its descriptors from the preprint and can pause or trace the illustrative exchange pulses.
+- **Figure 2 — The Synthetic Corpus Callosum**: evaluative module (situated human operator: normative teleology and goals, qualitative context evaluation, critical empirical verification, problem scoping and ethics); communicative conduit (prompt / response feedback loop); generative module (inference accelerator model: high-dimensional vector search, syntactic pattern traversal, in-context candidate synthesis, scalable matrix evaluation).
+- **Table 1 — Computational taxonomy across physical substrates**: compares carbon modality, silicon modality, and the coupled Bio-Silicon Synaptism system across physical substrate, power profile, transmission dynamics, vulnerability profile, operational adaptation, and primary role.
+
+## Scope and limitations
+
+- The paper is conceptual. The Hebbian mapping is an organizing cybernetic analogy, not a demonstrated equivalence across biological and semiconductor physics.
+- The five tenets have not been subjected to controlled empirical trials.
+- Human–AI collaboration does not universally guarantee synergistic outcomes and frequently introduces coordination loss or cognitive complacency.
+- Proposed future research would compare objective task accuracy, error-detection rates, and biological skill retention across three workflows: unassisted human baselines, passive automated delegation, and synchronous iterative collaboration.
+
+## Portal sections
+
+- [Introduction](index.html#introduction) — critique of Cartesian instrumentalism and the historical lineages of Wiener, Licklider, and Clark & Chalmers.
+- [Historical foundations](index.html#foundations) — Hebb's postulate, Shatz's co-activation phrase, STDP, homeostatic scaling, pruning, and cell assemblies.
+- [The five tenets](index.html#tenets) — complete explanations with explanatory insets.
+- [Substrate taxonomy](index.html#taxonomy) — Table 1 comparing carbon, silicon, and coupled modalities.
+- [The Continuum schema](index.html#schema) — interactive Figure 1 with component descriptors.
+- [The Synthetic Corpus Callosum](index.html#corpus-callosum) — Figure 2 and the functional metaphor.
+- [Scope and limitations](index.html#scope) — epistemic status and the proposed empirical agenda.
+- [References and archival citation](index.html#references) — the preprint's reference list, archival metadata, and a copyable BibTeX record.
+
+## Citation
+
+Suhaimi, F. bin. (2026). *Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25536954
+
+## Notes
+
+- This portal is a structured academic summary; the DOI-linked preprint is the source of record.
+- All substantive claims in this file and on the page are drawn from the preprint. No empirical results are added.
+
+## Optional
+
+- [Full text via the permanent DOI](https://doi.org/10.5281/zenodo.25536954)
+- [Zenodo record](https://zenodo.org/records/25536954)
+- [Author ORCID](https://orcid.org/0009-0007-9023-5370)

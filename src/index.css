@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-paper: #f2eee3;
+  --color-paper-deep: #ebe5d6;
+  --color-cream: #faf7ef;
+  --color-ink: #13221c;
+  --color-muted: #55635a;
+  --color-rule: #d6cfbc;
+
+  --color-forest: #0b1e18;
+  --color-forest-soft: #123329;
+  --color-forest-deep: #071410;
+
+  --color-acid: #d6f26b;
+  --color-acid-soft: #eaf7bd;
+
+  --color-bio: #96492a;
+  --color-bio-bright: #c46a3d;
+  --color-bio-soft: #f6ece3;
+  --color-clay: #d9a47f;
+
+  --color-silicon: #1f5f5a;
+  --color-silicon-bright: #5ba9a2;
+  --color-silicon-soft: #e9f0ee;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-serif);
+    font-size: 1.08rem;
+    line-height: 1.65;
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-acid);
+    color: var(--color-forest);
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :where(a, button, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /*
+   * Component-level motion decisions handle the illustrative connector pulses:
+   * they are not rendered at all under prefers-reduced-motion unless the visitor
+   * explicitly presses "Trace exchange". Only scrolling and incidental
+   * transitions are neutralised here.
+   */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.65625rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    line-height: 1.5;
+    text-transform: uppercase;
+  }
+
+  /* Hero atmosphere: a quiet grid, two substrate glows and a vignette. */
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(250, 247, 239, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(250, 247, 239, 0.06) 1px, transparent 1px);
+    background-size: 76px 76px;
+    -webkit-mask-image: radial-gradient(ellipse 85% 78% at 52% 42%, #000 30%, transparent 86%);
+    mask-image: radial-gradient(ellipse 85% 78% at 52% 42%, #000 30%, transparent 86%);
+  }
+
+  .hero-glow-a {
+    position: absolute;
+    left: -16rem;
+    top: -8rem;
+    width: 48rem;
+    height: 48rem;
+    border-radius: 9999px;
+    background: radial-gradient(circle at center, rgba(214, 242, 107, 0.2), rgba(214, 242, 107, 0.05) 42%, transparent 68%);
+    filter: blur(10px);
+  }
+
+  .hero-glow-b {
+    position: absolute;
+    right: -18rem;
+    top: -12rem;
+    width: 52rem;
+    height: 52rem;
+    border-radius: 9999px;
+    background: radial-gradient(circle at center, rgba(43, 122, 116, 0.55), rgba(43, 122, 116, 0.12) 45%, transparent 70%);
+    filter: blur(22px);
+  }
+
+  .hero-vignette {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 20, 16, 0) 35%, rgba(7, 20, 16, 0.5) 100%);
+  }
+
+  /* Figure 1 interactive connector pulses (only rendered when "Trace exchange" is on). */
+  .connector-pulse {
+    position: absolute;
+    z-index: 10;
+    display: block;
+    width: 5px;
+    height: 5px;
+    border-radius: 9999px;
+    background-color: var(--color-acid);
+    box-shadow: 0 0 12px 1px rgba(214, 242, 107, 0.7);
+    pointer-events: none;
+  }
+
+  .connector-pulse--h-right {
+    top: 25.5px;
+    left: 0;
+    animation: connector-x 2.8s linear infinite;
+  }
+
+  .connector-pulse--h-left {
+    top: 45.5px;
+    left: 0;
+    animation: connector-x-reverse 2.8s linear infinite;
+  }
+
+  .connector-pulse--v-down {
+    top: 0;
+    left: 21.5px;
+    animation: connector-y 2.8s linear infinite;
+  }
+
+  .connector-pulse--v-up {
+    top: 0;
+    left: 37.5px;
+    animation: connector-y-reverse 2.8s linear infinite;
+  }
+}
+
+@keyframes connector-x {
+  from {
+    transform: translateX(5px);
+  }
+  to {
+    transform: translateX(122px);
+  }
+}
+
+@keyframes connector-x-reverse {
+  from {
+    transform: translateX(122px);
+  }
+  to {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes connector-y {
+  from {
+    transform: translateY(5px);
+  }
+  to {
+    transform: translateY(82px);
+  }
+}
+
+@keyframes connector-y-reverse {
+  from {
+    transform: translateY(82px);
+  }
+  to {
+    transform: translateY(5px);
+  }
+}
